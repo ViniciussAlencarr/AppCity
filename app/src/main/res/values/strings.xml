@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">AppCity</string>
+
+    <string name="cities_screen_name">Cidades</string>
+    <string name="city_recommendations_screen_name">Recomendações de lugares</string>
+    <string name="recommendation_details_screen_name">Detalhes</string>
+    <string name="favorite_screen">Salvos</string>
+    <string name="profile_screen">Perfil</string>
+
+    <string name="bottom_bar_explore_screen">Explorar</string>
+    <string name="bottom_bar_saved_screen">Salvos</string>
+
+
+</resources>

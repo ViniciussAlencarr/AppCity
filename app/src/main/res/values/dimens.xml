@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="xs">4dp</dimen>
+    <dimen name="sm">8dp</dimen>
+    <dimen name="md">16dp</dimen>
+    <dimen name="lg">24dp</dimen>
+    <dimen name="xl">32dp</dimen>
+</resources>
